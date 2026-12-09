@@ -17,6 +17,7 @@ Depiction: http://rpetri.ch/cydia/displayrecorder/
 Dev: rpetrich
 Name: Display Recorder
 Website: http://rpetri.ch/cydia/displayrecorder/
+Icon: https://apt.sn0wcode.com/icons/displayrecorder.png
 
 Package: com.myrepospace.Siris.mcpepatch
 Version: 0.3.3.0
@@ -31,8 +32,8 @@ Section: MinecraftPE
 Description: MinecraftPE Mod and Multiplayer Patcher
 Author: Intyre
 Depiction: http://cydia.intyre.nl/depictions/mcpepatch.html
-Icon: file:///Applications/MCPEPatch.app/icon.png
 Name: MCPE Patch
+Icon: https://apt.sn0wcode.com/icons/mcpepatch.png
 
 Package: com.myrepospace.reaper-carlos.imcpedit
 Version: 4.1-2
@@ -49,6 +50,7 @@ Author: Intyre <carlitos12313@gmail.com>
 Depiction: http://myrepospace.com
 Name: iMCPEdit
 Sponsor: myRepoSpace.com <http://www.myRepoSpace.com>
+Icon: https://apt.sn0wcode.com/icons/imcpedit.png
 
 Package: com.sn0wcode.cydiapatch
 Version: 0.0.1-52+debug
@@ -79,3 +81,4 @@ Size: 565714
 MD5sum: 23a737861705b3ecd45ea56fa46a7f4b
 SHA1: 9047b8ade4bd3060781dcaf8bc1b90d3925e0317
 SHA256: 5b379cb854ee143cfda4a9656631f3b6a01dd47cd5b0ac138ca19895788b0dd7
+Icon: https://apt.sn0wcode.com/icons/emendomc.png
