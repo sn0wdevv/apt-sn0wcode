@@ -66,3 +66,16 @@ Description: An awesome MobileSubstrate tweak!
 Author: sn0wcode
 Name: CydiaPatch
 
+Package: com.zcodemt.emendomc
+Name: EmendoMC
+Version: 5.0
+Architecture: iphoneos-arm
+Description: Minecraft PE world and inventory editor
+Maintainer: sn0w
+Section: Utilities
+Depends: firmware (>= 5.0)
+Filename: ./debs/EmendoMC.deb
+Size: 565714
+MD5sum: 23a737861705b3ecd45ea56fa46a7f4b
+SHA1: 9047b8ade4bd3060781dcaf8bc1b90d3925e0317
+SHA256: 5b379cb854ee143cfda4a9656631f3b6a01dd47cd5b0ac138ca19895788b0dd7
